@@ -35,5 +35,5 @@ Script flow (high level)
 
 Requirements
 - R >= 4.4.2 (tested)
-- Required packages: `dplyr`, `mice`, `ordinal` (the driver will install missing packages)
+- Required packages: `dplyr`, `mice`, `ordinal`
 - The GSS 2012 data file is not included in this repository; obtain it separately and place it as `gss2012.RDS` before running.
